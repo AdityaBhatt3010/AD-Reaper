@@ -1,4 +1,4 @@
-# ☠️ AD REAPER
+# AD REAPER
 
 ### Active Directory Enumeration, Exploitation & Attack-Path Analysis
 
