@@ -104,6 +104,13 @@
                                  ],
                       "name":  "Henry Walker",
                       "password":  "Password123"
+                  },
+                  {
+                      "name":  "ftp svc",
+                      "password":  "qwerty"
+                      "kerberoastable":  {
+				"spn":"ftp"
+				}
                   }
               ],
     "groups":  [
