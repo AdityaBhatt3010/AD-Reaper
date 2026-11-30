@@ -108,6 +108,113 @@ For the complete Active Directory provisioning process, including domain creatio
 
 **Important:** Use **AD Genesis v1.1.1 or later** for the Kerberoasting demonstrations in this repository. Earlier versions do not include the Kerberoastable user provisioning functionality required for these PoCs.
 
+### Active Directory Schema
+
+The lab's Active Directory environment is provisioned using `AD_Schema.json`, which defines the domain, users, group memberships, local administrator assignments and service account configurations.
+
+The schema is consumed by **AD Genesis** to automate the provisioning process.
+
+The following is the schema used for this lab:
+
+```json
+{
+    "domain": "Adi.com",
+    "users": [
+        {
+            "local_admin": ["WS1", "WS2"],
+            "groups": ["Support"],
+            "name": "Benjamin Wright",
+            "password": "qwerty"
+        },
+        {
+            "local_admin": [],
+            "groups": ["Operations"],
+            "name": "Aditya Young",
+            "password": "Company123"
+        },
+        {
+            "local_admin": [],
+            "groups": ["Operations"],
+            "name": "Olivia King",
+            "password": "summer2024"
+        },
+        {
+            "local_admin": [],
+            "groups": ["Support"],
+            "name": "Jane Allen",
+            "password": "Secret123"
+        },
+        {
+            "local_admin": [],
+            "groups": ["Support"],
+            "name": "Sophia Hall",
+            "password": "monkey"
+        },
+        {
+            "local_admin": [],
+            "groups": ["Operations"],
+            "name": "Alexander Martin",
+            "password": "000000"
+        },
+        {
+            "local_admin": ["WS1", "WS2"],
+            "groups": ["Operations"],
+            "name": "Mia Bhatt",
+            "password": "111111"
+        },
+        {
+            "local_admin": ["WS1", "WS2"],
+            "groups": ["Support"],
+            "name": "Ava Anderson",
+            "password": "Admin@123"
+        },
+        {
+            "local_admin": ["WS1", "WS2"],
+            "groups": ["Operations"],
+            "name": "Sarah Harris",
+            "password": "guest123"
+        },
+        {
+            "local_admin": [],
+            "groups": ["Operations"],
+            "name": "Henry Walker",
+            "password": "Password123"
+        },
+        {
+            "name": "ftp svc",
+            "password": "qwerty",
+            "kerberoastable": {
+                "spn": "ftp"
+            }
+        }
+    ],
+    "groups": [
+        {
+            "name": "Operations"
+        },
+        {
+            "name": "Support"
+        },
+        {
+            "name": "HR"
+        }
+    ]
+}
+```
+
+**A few things to note:**
+
+- `domain`: Specifies the Active Directory domain.
+- `users`: Defines the domain user accounts and their configurations.
+- `local_admin`: Specifies the workstations on which a user should have local administrator privileges.
+- `groups`: Defines the domain groups to which users belong.
+- `kerberoastable`: Identifies a service account that should be configured with an SPN.
+- `spn`: Specifies the service identifier used for the Kerberoastable account.
+
+**Note:** The service account `ftp svc` is configured as Kerberoastable for the demonstration covered later in this repository.
+
+**Important:** Use AD Genesis v1.1.1 or later to provision this complete schema, including the Kerberoastable service account.
+
 ### Previous Tool Guides
 
 I also maintain separate introductory guides covering basic setup and commands. This repository skips the initial setup and focuses on the practical demonstrations and further enumeration.
