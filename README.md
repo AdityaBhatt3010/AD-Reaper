@@ -444,8 +444,6 @@ The result demonstrates how predictable and commonly reused passwords can expose
 
 And yes, the password combinations are intentionally weak because this is a controlled lab.
 
-![](AD/7/4.png)
-
 ---
 
 ## 🖥️ Active Directory Enumeration
@@ -462,7 +460,7 @@ For reference:
 192.168.136.132
 ```
 
-![](AD/7/5.png)
+![](AD/7/4.png)
 
 **WS2:**
 
@@ -470,7 +468,7 @@ For reference:
 192.168.136.134
 ```
 
-![](AD/7/6.png)
+![](AD/7/5.png)
 
 And our Domain Controller:
 
@@ -485,6 +483,8 @@ Let's identify machines exposing WinRM across the subnet.
 ```bash
 crackmapexec -t 1000 winrm 192.168.136.0/24
 ```
+
+![](AD/7/6.png)
 
 The output identified the following:
 
