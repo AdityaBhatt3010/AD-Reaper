@@ -973,6 +973,8 @@ User : sshd
 LM   :
 ```
 
+![](AD/7/19.png)
+
 The output shown is an excerpt of the recorded results.
 
 ### 4. Understanding the Important Fields
@@ -985,7 +987,6 @@ The output shown is an excerpt of the recorded results.
 
 The `krbtgt` account deserves particular attention because its key material is used in the Kerberos ticket-granting process. Compromise of this account's secret can have serious domain-wide consequences.
 
-![](AD/7/19.png)
 
 ### A Security Observation
 
@@ -1739,8 +1740,8 @@ The commands demonstrated here cover only a small part of PowerView's functional
 
 ### My Projects
 
--   [Kerberos](https://github.com/AdityaBhatt3010/Kerberos)
 -   [AD Genesis](https://github.com/AdityaBhatt3010/AD-Genesis)
+-   [Kerberos](https://github.com/AdityaBhatt3010/Kerberos)
 -   [CrackMapExec -- Active Directory Exploitation & Enumeration](https://github.com/AdityaBhatt3010/CrackMapExec-Active-Directory-Exploitation-and-Enumeration)
 -   [BloodHound -- Active Directory Enumeration](https://github.com/AdityaBhatt3010/BloodHound-Active-Directory-Enumeration)
 
